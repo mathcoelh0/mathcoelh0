@@ -38,10 +38,10 @@
 
 ```yaml
 name:     Matheus 
-location: Rio de Janeiro, BR 🇧🇷
+location: BR 🇧🇷
 role:     Web Developer & Security Analyst
-edu:      Segurança da Informação (em andamento)
-military: Ex-Fuzileiro Naval ⚓ (~10 anos)
+edu:      Segurança da Informação 
+military: Ex-Fuzileiro Naval (~10 anos)
 motto:    "O esforço supera o talento."
 ```
 
