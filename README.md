@@ -1,265 +1,320 @@
+<!-- ═══════════════════════════════════════════════════════════════════
+     OPERATOR DOSSIER · mathcoelh0
+     Last SITREP: 2026-12
+═══════════════════════════════════════════════════════════════════ -->
+ 
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:00ff41,100:0d1117&height=180&section=header&text=&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,50:0f2e4c,100:00d9ff&height=220&section=header&text=mathcoelh0&fontColor=e6f1ff&fontSize=68&fontAlignY=35&desc=Security%20Analyst%20%E2%80%A2%20GRC%20%E2%80%A2%20Blue%20Team&descSize=18&descAlignY=58&animation=fadeIn" />
  
 <br>
  
 <a href="https://github.com/mathcoelh0">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&repeat=true&width=720&height=50&lines=%24+sudo+matheus+--init;Security+Analyst+%E2%80%A2+GRC+%E2%80%A2+Blue+Team;ISO%2FIEC+27001+%E2%80%A2+SGSI+%E2%80%A2+EASM;Ex-Fuzileiro+Naval+%E2%9A%93+%7C+%7E10+anos;O+esfor%C3%A7o+supera+o+talento." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&repeat=true&width=820&height=42&lines=%5B+STATUS+%5D+Operational+%E2%80%A2+Monitoring+%26+hardening;%5B+MISSION+%5D+ISO%2FIEC+27001%3A2022+readiness;%5B+MINDSET+%5D+Defense-in-depth+%E2%80%A2+Assume+breach;%5B+CREED+%5D+O+esfor%C3%A7o+supera+o+talento." alt="Status line" />
 </a>
  
-<br>
+<br><br>
  
 <a href="https://www.linkedin.com/in/matheus-coelhosec/">
-  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" />
-</a>&nbsp;
+  <img src="https://img.shields.io/badge/LinkedIn-matheus--coelhosec-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a0e27" />
+</a>
 <a href="mailto:matheus00coelho@gmail.com">
-  <img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" />
-</a>&nbsp;
+  <img src="https://img.shields.io/badge/Secure%20Channel-matheus00coelho%40gmail.com-00d9ff?style=flat-square&logo=protonmail&logoColor=white&labelColor=0a0e27" />
+</a>
 <a href="https://github.com/mathcoelh0">
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" />
+  <img src="https://img.shields.io/badge/GitHub-mathcoelh0-e6f1ff?style=flat-square&logo=github&logoColor=white&labelColor=0a0e27" />
 </a>
  
 <br>
  
-![Visitas](https://komarev.com/ghpvc/?username=mathcoelh0&color=00ff41&style=flat-square&label=Profile+Views)&nbsp;&nbsp;
-![Seguidores](https://img.shields.io/github/followers/mathcoelh0?label=Followers&style=flat-square&color=00ff41&labelColor=0d1117)&nbsp;&nbsp;
-![Estrelas](https://img.shields.io/github/stars/mathcoelh0?label=Stars&style=flat-square&color=00ff41&labelColor=0d1117)
+<img src="https://img.shields.io/badge/CLEARANCE-SECURITY_ANALYST-00d9ff?style=flat-square&labelColor=0a0e27" />
+<img src="https://img.shields.io/badge/BASE_OF_OPS-BR%20%F0%9F%87%A7%F0%9F%87%B7-e6f1ff?style=flat-square&labelColor=0a0e27" />
+<img src="https://img.shields.io/badge/STATUS-%E2%97%89_ACTIVE-ff3860?style=flat-square&labelColor=0a0e27" />
+ 
+<br><br>
+ 
+![Visitas](https://komarev.com/ghpvc/?username=mathcoelh0&color=00d9ff&style=flat-square&label=Intel+Views&labelColor=0a0e27)
+![Seguidores](https://img.shields.io/github/followers/mathcoelh0?label=Allies&style=flat-square&color=00d9ff&labelColor=0a0e27)
+![Estrelas](https://img.shields.io/github/stars/mathcoelh0?label=Endorsements&style=flat-square&color=00d9ff&labelColor=0a0e27)
  
 </div>
  
 <br>
  
-<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
- 
-<img align="right" width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathcoelh0&layout=donut&langs_count=6&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=e6edf3&ring_color=00ff41" />
- 
-## `> whoami` &nbsp; <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="22">
- 
-```yaml
-name:     Matheus
-location: BR 🇧🇷
-role:     Security Analyst · GRC & Blue Team
-focus:    ISO/IEC 27001 · SGSI · Vulnerability Mgmt · Cloud Security
-edu:      Segurança da Informação
-military: Ex-Fuzileiro Naval (~10 anos)
-motto:    "O esforço supera o talento."
-```
- 
-Profissional em transição da carreira militar para tecnologia — combinando **disciplina**, **gestão de crises** e **tomada de decisão sob pressão** com segurança da informação, governança (SGSI/ISO 27001) e cloud security.
- 
-Atualmente apoiando a operação do SGSI de um produto SaaS em preparação para a certificação **ISO/IEC 27001:2022**, com atuação em gestão de vulnerabilidades (EASM, CVSS, EPSS, CISA KEV), IAM e governança em ambiente Microsoft Azure.
- 
-> 🔴 **Mentalidade Red Team** · 🔵 **Execução Blue Team** · 🟢 **Governança & Compliance**
- 
-<br clear="right"/>
- 
 ---
  
-<!-- ═══════════════════════════ TECH STACK ═══════════════════════════ -->
+<!-- ═══════════════════════════ DOSSIÊ ═══════════════════════════ -->
  
-## `> cat stack.yml`
+## `[ DOSSIÊ ]`
+ 
+```c
+/*
+ *  ────────────────────────────────────────────────────────────
+ *   FILE  : operator_profile.dat
+ *   LEVEL : UNCLASSIFIED / PUBLIC
+ *   HASH  : SHA-256 verified
+ *  ────────────────────────────────────────────────────────────
+ */
+ 
+struct Operator {
+    char   callsign[32]  = "mathcoelh0";
+    char   name[32]      = "Matheus";
+    char   region[8]     = "BR";
+    char   role[64]      = "Security Analyst · GRC + Blue Team";
+    char   focus[128]    = "ISO/IEC 27001 · SGSI · Vulnerability Mgmt · Cloud Security";
+    char   edu[64]       = "Segurança da Informação (em curso)";
+    char   service[64]   = "Fuzileiros Navais — Marinha do Brasil (~10 anos)";
+    char   motto[64]     = "O esforço supera o talento.";
+};
+```
+ 
+Transição de **~10 anos no Corpo de Fuzileiros Navais** para a área de Segurança da Informação. O background militar não é detalhe de bio — é método: **disciplina de processo**, **gestão de crise**, **decisão sob pressão** e rastreabilidade. Hoje atuo no cruzamento entre **governança (SGSI/ISO 27001)**, **gestão de vulnerabilidades** e **operação Blue Team** em ambientes **Microsoft Azure**.
+ 
+<br>
+ 
+<!-- ═══════════════════════════ MISSÃO ═══════════════════════════ -->
+ 
+## `[ MISSÃO ATUAL ]`
  
 <table>
-  <tr>
-    <td align="center" width="50%">
+<tr>
+<td width="33%" valign="top">
  
-### 🛡️ &nbsp; Segurança & Governança
+### Objetivo
  
-<br>
+Apoiar a operação de um SGSI em preparação para a certificação **ISO/IEC 27001:2022**, garantindo que políticas, acessos e vulnerabilidades fiquem com evidência auditável.
  
-![ISO 27001](https://img.shields.io/badge/ISO%2FIEC_27001-005A9C?style=for-the-badge&logo=iso&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Entra ID](https://img.shields.io/badge/Entra_ID-0067B8?style=for-the-badge&logo=microsoft&logoColor=white)
-![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FF0000?style=for-the-badge&logo=crowdstrike&logoColor=white)
-![Palo Alto](https://img.shields.io/badge/Palo_Alto-00CC66?style=for-the-badge&logo=paloaltonetworks&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+</td>
+<td width="33%" valign="top">
  
-  </td>
-    <td align="center" width="50%">
+### Doutrina
  
-### ⚙️ &nbsp; Dev & Automação
+**Defense-in-depth** · **Zero Trust** · **Assume breach** · **Menor privilégio**. Priorização por risco real (EPSS + KEV), não só por CVSS.
  
-<br>
+</td>
+<td width="33%" valign="top">
  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=1d1d1d)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Métricas
  
-  </td>
-  </tr>
+SLAs de correção: `P1 ≤ 48h` · `P2 ≤ 7d` · `P3 ≤ 30d` · `P4 ≤ 90d`. Rastreabilidade em cada acesso, política e correção.
+ 
+</td>
+</tr>
 </table>
  
-<details>
-<summary> <b>🔧 Arsenal Completo</b> &nbsp; <sub>(clique para expandir)</sub> </summary>
 <br>
+ 
+<!-- ═══════════════════════════ CAPACIDADES ═══════════════════════════ -->
+ 
+## `[ MATRIZ DE CAPACIDADES ]`
+ 
+> Framework mental: **NIST CSF** — Identify · Protect · Detect · Respond · Recover
+ 
+<table>
+<tr>
+<th align="left" width="18%">Função</th>
+<th align="left" width="42%">Capacidade</th>
+<th align="left" width="40%">Stack</th>
+</tr>
+<tr>
+<td><code>IDENTIFY</code></td>
+<td>Gestão de ativos, EASM, análise de risco, Gap Analysis ISO 27001</td>
+<td>EASM · NVD · EPSS · CISA KEV · CVSS v3.1/v4.0</td>
+</tr>
+<tr>
+<td><code>PROTECT</code></td>
+<td>Hardening, IAM, políticas de SGSI, controle de acesso</td>
+<td>Entra ID · MFA · POL/ET-SGSI · LGPD</td>
+</tr>
+<tr>
+<td><code>DETECT</code></td>
+<td>Monitoramento de endpoints, análise de logs, triagem de alertas</td>
+<td>CrowdStrike · Trend Vision One · Graylog · Grafana</td>
+</tr>
+<tr>
+<td><code>RESPOND</code></td>
+<td>Resposta a incidentes, escalonamento, PIR (Post-Incident Review)</td>
+<td>Snort · Wireshark · Runbooks · Jira</td>
+</tr>
+<tr>
+<td><code>RECOVER</code></td>
+<td>Continuidade, testes de restore, lições aprendidas</td>
+<td>PCN · DR · Azure Backup</td>
+</tr>
+<tr>
+<td><code>GOVERN</code></td>
+<td>Documentação auditável, matriz RACI, questionários de terceiros</td>
+<td>SoA · Anexo A · RACI · Third-party assessment</td>
+</tr>
+</table>
+ 
+<br>
+ 
+<!-- ═══════════════════════════ ARSENAL ═══════════════════════════ -->
+ 
+## `[ ARSENAL ]`
  
 <div align="center">
  
-| Categoria | Ferramentas / Frameworks |
-|-----------|--------------------------|
-| **Governança & Compliance** | ISO/IEC 27001:2022 · SoA · Gap Analysis · LGPD · NIST CSF · CIS Controls |
-| **Gestão de Vulnerabilidades** | EASM · CVSS · EPSS · CISA KEV · Nessus · Planos de Ação (SLAs P1–P4) |
-| **Cloud Security** | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Entra ID](https://img.shields.io/badge/Entra_ID-0067B8?style=flat-square&logo=microsoft&logoColor=white) ![M365](https://img.shields.io/badge/M365-D83B01?style=flat-square&logo=microsoft365&logoColor=white) |
-| **EDR / Endpoint** | ![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FF0000?style=flat-square&logo=crowdstrike&logoColor=white) ![Trend Vision One](https://img.shields.io/badge/Trend_Vision_One-D71921?style=flat-square&logo=trendmicro&logoColor=white) |
-| **Network Defense** | ![Palo Alto](https://img.shields.io/badge/Palo_Alto_NGFW-00CC66?style=flat-square&logo=paloaltonetworks&logoColor=white) ![FortiGate](https://img.shields.io/badge/FortiGate-EE3124?style=flat-square&logo=fortinet&logoColor=white) ![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white) |
-| **Pentest & Recon** | ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Medusa](https://img.shields.io/badge/Medusa-333333?style=flat-square&logoColor=white) |
-| **SIEM / Logging** | ![Graylog](https://img.shields.io/badge/Graylog-FF3633?style=flat-square&logo=graylog&logoColor=white) ![Snort](https://img.shields.io/badge/Snort-FF0044?style=flat-square&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) |
-| **Dev Web** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=1d1d1d) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
+**Cloud & Identity**
+ 
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white&labelColor=0a0e27)
+![Entra ID](https://img.shields.io/badge/Entra_ID-0067B8?style=for-the-badge&logo=microsoft&logoColor=white&labelColor=0a0e27)
+![M365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft365&logoColor=white&labelColor=0a0e27)
+![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white&labelColor=0a0e27)
+ 
+**Governance & Compliance**
+ 
+![ISO 27001](https://img.shields.io/badge/ISO%2FIEC_27001%3A2022-005A9C?style=for-the-badge&logoColor=white&labelColor=0a0e27)
+![LGPD](https://img.shields.io/badge/LGPD-00875F?style=for-the-badge&logoColor=white&labelColor=0a0e27)
+![NIST CSF](https://img.shields.io/badge/NIST_CSF-1F2937?style=for-the-badge&logoColor=white&labelColor=0a0e27)
+![CIS Controls](https://img.shields.io/badge/CIS_Controls-9B1B30?style=for-the-badge&logoColor=white&labelColor=0a0e27)
+ 
+**EDR / XDR / Network Defense**
+ 
+![CrowdStrike](https://img.shields.io/badge/CrowdStrike_Falcon-FA0F00?style=for-the-badge&logo=crowdstrike&logoColor=white&labelColor=0a0e27)
+![Trend Vision One](https://img.shields.io/badge/Trend_Vision_One-D71921?style=for-the-badge&logo=trendmicro&logoColor=white&labelColor=0a0e27)
+![Palo Alto](https://img.shields.io/badge/Palo_Alto_NGFW-00CC66?style=for-the-badge&logo=paloaltonetworks&logoColor=white&labelColor=0a0e27)
+![FortiGate](https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white&labelColor=0a0e27)
+![pfSense](https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white&labelColor=0a0e27)
+ 
+**Offensive & Analysis**
+ 
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=0a0e27)
+![Nessus](https://img.shields.io/badge/Nessus-00C176?style=for-the-badge&logo=tenable&logoColor=white&labelColor=0a0e27)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0a0e27)
+![Kali](https://img.shields.io/badge/Kali-557C94?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=0a0e27)
+ 
+**SIEM / Observability**
+ 
+![Graylog](https://img.shields.io/badge/Graylog-FF3633?style=for-the-badge&logo=graylog&logoColor=white&labelColor=0a0e27)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white&labelColor=0a0e27)
+![Snort](https://img.shields.io/badge/Snort-FF0044?style=for-the-badge&logoColor=white&labelColor=0a0e27)
+ 
+**Dev & Automation**
+ 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0a0e27)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0a0e27)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=1d1d1d&labelColor=0a0e27)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white&labelColor=0a0e27)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0a0e27)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0a0e27)
  
 </div>
  
-</details>
+<br>
  
----
+<!-- ═══════════════════════════ OPERAÇÕES ═══════════════════════════ -->
  
-<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
- 
-## `> ls projetos/ --featured`
+## `[ OPERAÇÕES PÚBLICAS ]`
  
 <div align="center">
  
 <a href="https://github.com/mathcoelh0/Crowdstrike-automa-o">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mathcoelh0&repo=Crowdstrike-automa-o&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=8b949e&border_color=21262d" />
-</a>&nbsp;
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mathcoelh0&repo=Crowdstrike-automa-o&hide_border=true&bg_color=0a0e27&title_color=00d9ff&icon_color=00d9ff&text_color=94a3b8&border_color=1e293b" />
+</a>
 <a href="https://github.com/mathcoelh0/Ferramenta-de-Teste-de-Penetracao">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mathcoelh0&repo=Ferramenta-de-Teste-de-Penetracao&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=8b949e&border_color=21262d" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mathcoelh0&repo=Ferramenta-de-Teste-de-Penetracao&hide_border=true&bg_color=0a0e27&title_color=00d9ff&icon_color=00d9ff&text_color=94a3b8&border_color=1e293b" />
 </a>
  
 <a href="https://github.com/mathcoelh0/CriptografiaDescriptografia">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mathcoelh0&repo=CriptografiaDescriptografia&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=8b949e&border_color=21262d" />
-</a>&nbsp;
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mathcoelh0&repo=CriptografiaDescriptografia&hide_border=true&bg_color=0a0e27&title_color=00d9ff&icon_color=00d9ff&text_color=94a3b8&border_color=1e293b" />
+</a>
 <a href="https://github.com/mathcoelh0/AntiForcaBruta">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mathcoelh0&repo=AntiForcaBruta&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=8b949e&border_color=21262d" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=mathcoelh0&repo=AntiForcaBruta&hide_border=true&bg_color=0a0e27&title_color=00d9ff&icon_color=00d9ff&text_color=94a3b8&border_color=1e293b" />
 </a>
  
 </div>
  
----
+<br>
  
-<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+<!-- ═══════════════════════════ ATIVIDADE ═══════════════════════════ -->
  
-## `> git log --oneline --graph`
+## `[ ACTIVITY LOG ]`
  
 <div align="center">
  
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mathcoelh0&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=e6edf3&ring_color=00ff41" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mathcoelh0&hide_border=true&background=0d1117&stroke=21262d&ring=00ff41&fire=ff6633&currStreakLabel=00ff41&sideLabels=8b949e&dates=8b949e&currStreakNum=e6edf3&sideNums=e6edf3" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mathcoelh0&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0e27&title_color=00d9ff&icon_color=00d9ff&text_color=e6f1ff&ring_color=00d9ff" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=mathcoelh0&hide_border=true&background=0a0e27&stroke=1e293b&ring=00d9ff&fire=ff3860&currStreakLabel=00d9ff&sideLabels=94a3b8&dates=94a3b8&currStreakNum=e6f1ff&sideNums=e6f1ff" />
+ 
+<br><br>
+ 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mathcoelh0&bg_color=0a0e27&color=00d9ff&line=00d9ff&point=ff3860&area=true&area_color=00d9ff20&hide_border=true&custom_title=Commit%20Telemetry" width="98%" />
+ 
+<br><br>
+ 
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathcoelh0&layout=compact&langs_count=8&hide_border=true&bg_color=0a0e27&title_color=00d9ff&text_color=94a3b8" width="48%" />
  
 </div>
  
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mathcoelh0&bg_color=0d1117&color=00ff41&line=00ff41&point=ff6633&area=true&area_color=00ff4120&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es" width="98%" />
-</div>
+<br>
  
----
+<!-- ═══════════════════════════ ROADMAP ═══════════════════════════ -->
  
-<!-- ═══════════════════════════ COMPETÊNCIAS ═══════════════════════════ -->
+## `[ ROADMAP OPERACIONAL ]`
  
-## `> tree competencias/`
+```yaml
+# ~/.config/roadmap.yaml
  
-```
-competencias/
-│
-├── 🏛️ governanca/
-│   ├── ISO/IEC 27001:2022 — SGSI, SoA, Gap Analysis do Anexo A
-│   ├── Gestão de Riscos — identificação, análise, tratamento
-│   ├── Documentação técnica — políticas, procedimentos, especificações
-│   ├── LGPD — princípios e controles aplicáveis
-│   └── Resposta a questionários de third-party vendor security
-│
-├── 🎯 gestao_vulnerabilidades/
-│   ├── EASM — External Attack Surface Management
-│   ├── Priorização — CVSS, EPSS, CISA KEV, MTTR
-│   ├── Planos de Ação de Correção — SLAs P1 (48h) · P2 (7d) · P3 (30d) · P4 (90d)
-│   └── Scanning — Nessus, análise de relatórios e consolidação
-│
-├── ☁️ cloud_security/
-│   ├── Microsoft Azure — App Services, PostgreSQL, Storage, WAF, DNS
-│   ├── Microsoft Entra ID — IAM, MFA, princípio do menor privilégio
-│   ├── Ciclo joiner-mover-leaver — onboarding, movimentação, offboarding
-│   └── Microsoft 365, SharePoint, Grafana
-│
-├── 🛡️ blue_team/
-│   ├── EDR — CrowdStrike, Trend Vision One
-│   ├── Firewall & Network — Palo Alto NGFW, FortiGate, pfSense
-│   ├── Hardening de Linux & administração de servidores
-│   └── Incident Response & Log Analysis — Graylog, Snort
-│
-├── 🌐 desenvolvimento/
-│   ├── Sistemas web completos (PHP puro, MVC)
-│   ├── Frontend responsivo (HTML, CSS, JS)
-│   ├── Integrações com banco de dados (MySQL, PostgreSQL)
-│   └── Deploy e configuração (cPanel, .htaccess, Docker)
-│
-└── ⚙️ automacao/
-    ├── Scripts Python para análise de ameaças
-    ├── Automação de workflows com Bash
-    └── Ferramentas defensivas (anti-brute-force, crypto)
+active:
+  - "Preparação ISO/IEC 27001:2022 — SGSI, SoA, Gap Analysis Anexo A"
+  - "Gestão contínua de vulnerabilidades em ambiente Azure"
+  - "Automação de triagem SOC e enriquecimento de alertas"
+ 
+certifications:
+  pursuing:
+    - { name: "ISO 27001 Lead Implementer / Auditor", eta: "2027" }
+    - { name: "AZ-500 — Azure Security Engineer",      eta: "2027" }
+    - { name: "eJPT — Junior Penetration Tester",      eta: "2027" }
+  horizon:
+    - "OSCP"
+    - "CEH / CRTP"
+    - "GCIH — GIAC Certified Incident Handler"
+ 
+learning:
+  - "Threat Hunting com KQL (Sentinel / Defender)"
+  - "Detection Engineering · Sigma rules"
+  - "Cloud Native Security — CSPM, CWPP"
+  - "MITRE ATT&CK mapping e Purple Team exercises"
 ```
  
----
+<br>
  
-<!-- ═══════════════════════════ FORMAÇÃO ═══════════════════════════ -->
- 
-## `> cat roadmap.conf`
- 
-```ini
-[ACADÊMICO]
-Curso    = Segurança da Informação
-Status   = ◉ Em andamento
- 
-[MILITAR]
-Corpo    = Fuzileiros Navais — Marinha do Brasil ⚓
-Serviço  = ~10 anos
-Skills   = Liderança | Gestão de Crises | Disciplina | Decisão sob pressão
- 
-[EXPERIÊNCIA ATUAL]
-Área     = GRC + Blue Team
-Foco     = Preparação para certificação ISO/IEC 27001:2022
-Ambiente = Microsoft Azure · Entra ID · M365
- 
-[PRÓXIMOS OBJETIVOS]
-Meta_01  = Certificação — ISO 27001 Lead Implementer / Auditor
-Meta_02  = Cloud Security — AZ-500 (Azure Security Engineer)
-Meta_03  = Segurança Ofensiva — eJPT → OSCP track
-Meta_04  = Threat Intelligence & Hunting
-```
- 
----
- 
-<!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+<!-- ═══════════════════════════ CANAL ═══════════════════════════ -->
  
 <div align="center">
  
-## `> ping contato`
+## `[ CANAL DE COMUNICAÇÃO ]`
  
-Aberto a **oportunidades**, **colaborações** e bons papos sobre tecnologia e segurança.
+Aberto a **oportunidades**, **colaborações em projetos open source** de segurança  
+e boas conversas sobre threat intel, GRC, cloud security e defensive engineering.
  
 <br>
  
 <a href="https://www.linkedin.com/in/matheus-coelhosec/">
-  <img src="https://img.shields.io/badge/Conectar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-%20CONECTAR%20NO%20LINKEDIN%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0e27" />
+</a>
 <a href="https://github.com/mathcoelh0">
-  <img src="https://img.shields.io/badge/Seguir_no_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/-%20SEGUIR%20NO%20GITHUB%20-e6f1ff?style=for-the-badge&logo=github&logoColor=0a0e27&labelColor=0a0e27" />
+</a>
 <a href="mailto:matheus00coelho@gmail.com">
-  <img src="https://img.shields.io/badge/Enviar_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/-%20INICIAR%20CANAL%20SEGURO%20-00d9ff?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0a0e27" />
 </a>
  
 <br><br>
  
 ```
-"O esforço supera o talento." — Matheus C.
+┌────────────────────────────────────────────────────────┐
+│  "O esforço supera o talento."                         │
+│                                      — Matheus C.      │
+└────────────────────────────────────────────────────────┘
 ```
  
 <br>
  
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00ff41,50:161b22,100:0d1117&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:0f2e4c,100:0a0e27&height=120&section=footer" />
+ 
+<sub>⚠ Este perfil é um documento vivo. Último SITREP: <code>2026-12</code>.</sub>
  
 </div>
  
