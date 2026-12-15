@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Matheus Coelho — Segurança da Informação</title>
+  <desc id="desc">Blue Team, EASM e SGSI. GitHub: @mathcoelh0.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0.7">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#111D2E"/>
+    </linearGradient>
+    <linearGradient id="lines" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22364B" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#35536E" stop-opacity="0.85"/>
+    </linearGradient>
+    <clipPath id="bounds">
+      <rect x="0.5" y="0.5" width="1279" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="18" fill="url(#background)" stroke="#243142"/>
+  <g clip-path="url(#bounds)" fill="none" stroke="url(#lines)" stroke-width="1.5">
+    <path d="M872 72H1004L1050 118H1185L1223 80H1280"/>
+    <path d="M938 248H1028L1090 186H1280"/>
+    <path d="M895 154H1085L1159 80H1218"/>
+    <path d="M1028 320V248L1104 172V0"/>
+    <path d="M1190 320V224L1147 181V100L1192 55H1280"/>
+  </g>
+  <g fill="#111D2E" stroke="#43627E" stroke-width="1.5">
+    <circle cx="1004" cy="72" r="5"/>
+    <circle cx="1028" cy="248" r="5"/>
+    <circle cx="1147" cy="100" r="5"/>
+    <circle cx="1190" cy="224" r="5"/>
+    <circle cx="1218" cy="80" r="5"/>
+  </g>
+  <circle cx="1104" cy="172" r="22" fill="#153248" stroke="#285775" stroke-width="1.5"/>
+  <circle cx="1104" cy="172" r="7" fill="#38BDF8"/>
+  <path d="M40 58V260" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="72" y="67" fill="#7DD3FC" font-size="18" font-weight="650" letter-spacing="2.2">SEGURANÇA DA INFORMAÇÃO</text>
+    <text x="69" y="151" fill="#F0F6FC" font-size="72" font-weight="720" letter-spacing="-2.4">Matheus Coelho</text>
+    <text x="72" y="204" fill="#C5D2DF" font-size="28" font-weight="450" letter-spacing="0.2">Blue Team · EASM · SGSI</text>
+    <text x="72" y="264" fill="#9DAFBE" font-size="20" font-weight="450">@mathcoelh0</text>
+  </g>
+</svg>

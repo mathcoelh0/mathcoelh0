@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="32" viewBox="0 0 116 32" role="img" aria-labelledby="title">
+  <title id="title">Projetos</title>
+  <rect x="0.5" y="0.5" width="115" height="31" rx="6" fill="#152234" stroke="#40516A"/>
+  <g fill="none" stroke="#38BDF8" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 11h5l2 2h7v9H15Z"/>
+    <path d="M15 16h14"/>
+  </g>
+  <text x="39" y="21" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">Projetos</text>
+</svg>
